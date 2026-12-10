@@ -1,7 +1,13 @@
 project:
   type: book
+  output-dir: docs        # GitHub Pages serves main:/docs
 
 book:
+  title: "PhD Dissertation"
+  author: "Ambra Perugini"
+  repo-url: https://github.com/ambraperugini/PhD_Dissertation
+  site-url: https://ambraperugini.github.io/PhD_Dissertation/
+  downloads: [pdf]
   chapters:
     - index.qmd
     - chapter1/chapter1.qmd
@@ -17,10 +23,9 @@ bibliographystyle: apa
 
 format:
     html:
-      toc: false            # Table of Contents
+      toc: true
       number-sections: true
-      colorlinks: true    
-      fontfamily: times
+      css: styles.css
     pdf:
       documentclass: book
       papersize: a4
@@ -30,11 +35,17 @@ format:
       include-in-header:
         text: |
           \usepackage{setspace}
+          \usepackage{booktabs}
+          \usepackage{multirow}
+          \usepackage{float}
       include-before-body: Frontespizio.tex
-      toc: false            # Table of Contents
+      template-partials:
+        - partials/before-body.tex   # skip Quarto's own title page
+      toc: false
       number-sections: true
-      colorlinks: true    
+      colorlinks: true
       fontfamily: times
 
 execute:
   cache: true
+  echo: false             # chapters that want visible code set it per chunk

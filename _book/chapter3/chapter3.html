@@ -299,12 +299,12 @@ window.Quarto = {
 <li><p><span class="math inline">\(n\)</span> = 10, 50, 100, 300, 500, 1000; sample size, equal in the two samples.</p></li>
 </ul>
 <p><a href="#fig-simulation" class="quarto-xref">Figure&nbsp;<span>3.1</span></a> displays the experimental scenarios: the black curves correspond to the first population, consistently modeled as <span class="math inline">\(\mathcal{SN}(0,1,0) \equiv N(0,1)\)</span>, whereas the red curves represent the second population <span class="math inline">\(\mathcal{SN}(\xi,\omega,\alpha)\)</span>. The vertical dashed lines indicate the means of these second distributions and also the mean difference, <span class="math inline">\(\delta\)</span>. Here <span class="math inline">\(\delta\)</span> is the mean difference and <span class="math inline">\(\sigma\)</span> is the target SD of the second population; when <span class="math inline">\(\alpha\neq0\)</span>, the skew-normal location and scale <span class="math inline">\((\xi,\omega)\)</span> differ from the mean and standard deviation and are obtained by transforming <span class="math inline">\((\delta,\sigma,\alpha)\)</span> using <a href="#eq-xiomegaSN" class="quarto-xref">Equation&nbsp;<span>3.4</span></a>.</p>
-<div class="cell" data-layout-align="center">
+<div class="cell">
 <div class="cell-output-display">
-<div id="fig-simulation" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!t" data-fig-align="center">
+<div id="fig-simulation" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-simulation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<embed src="chapter3_files/figure-html/fig-simulation-1.pdf" class="img-fluid quarto-figure quarto-figure-center" data-fig-pos="!t" width="768">
+<img src="chapter3_files/figure-html/fig-simulation-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-simulation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.1: Representation of the simulation. In each panel, the black curves correspond to the first population <span class="math inline">\(\mathcal{SN}(0,1,0) \equiv N(0,1)\)</span>, while the red curves correspond to the second population <span class="math inline">\(\mathcal{SN}(\xi,\omega,\alpha)\)</span>.
@@ -393,12 +393,12 @@ NRMSE = RMSE / (max(obs) − min(obs)),
 <section id="descriptive-statistics" class="level2" data-number="3.10">
 <h2 data-number="3.10" class="anchored" data-anchor-id="descriptive-statistics"><span class="header-section-number">3.10</span> Descriptive statistics</h2>
 <p>In <a href="#fig-correlations" class="quarto-xref">Figure&nbsp;<span>3.2</span></a> reports the pairwise Pearson’s correlations among the four effect size indices considered in the study (Cohen’s <span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>, and <span class="math inline">\(\eta\)</span>) across all 48 simulated conditions.</p>
-<div class="cell" data-layout-align="center">
+<div class="cell">
 <div class="cell-output-display">
-<div id="fig-correlations" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!t" data-fig-align="center">
+<div id="fig-correlations" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-correlations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<embed src="chapter3_files/figure-html/fig-correlations-1.pdf" class="img-fluid quarto-figure quarto-figure-center" data-fig-pos="!t" width="288">
+<img src="chapter3_files/figure-html/fig-correlations-1.png" class="img-fluid figure-img" width="288">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-correlations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.2: Pairwise Pearson’s correlation between indexes. <span class="math inline">\(d\)</span> = Cohen’s <span class="math inline">\(d\)</span>, CL = Common Language Effect Size, <span class="math inline">\(\eta_p\)</span> = paranetric overlap, <span class="math inline">\(\eta\)</span> = nonparametric overlap
@@ -415,12 +415,12 @@ Figure&nbsp;3.2: Pairwise Pearson’s correlation between indexes. <span class="
 <section id="relative-mean-bias-rmb" class="level3" data-number="3.11.1">
 <h3 data-number="3.11.1" class="anchored" data-anchor-id="relative-mean-bias-rmb"><span class="header-section-number">3.11.1</span> Relative Mean Bias (RMB)</h3>
 <p><a href="#fig-RMB" class="quarto-xref">Figure&nbsp;<span>3.3</span></a> shows the RMB for each index as a function of sample size and under different experimental conditions. Overall, <span class="math inline">\(\eta\)</span> and Cohen’s <span class="math inline">\(d\)</span> display the lowest bias, with values consistently close to zero across all conditions. CLES also exhibits relatively low bias across scenarios with equal means, but shows biased estimates when there is difference in means (<span class="math inline">\(\delta = 2\)</span>). In the opposite way, <span class="math inline">\(\eta_p\)</span> shows unbiased estimates under same variance (<span class="math inline">\(\sigma = 1\)</span>) and biased estimates when variance is non-homogeneous between the two groups (<span class="math inline">\(\sigma = 5\)</span>).</p>
-<div class="cell" data-layout-align="center">
+<div class="cell">
 <div class="cell-output-display">
-<div id="fig-RMB" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!t" data-fig-align="center">
+<div id="fig-RMB" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-RMB-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<embed src="chapter3_files/figure-html/fig-RMB-1.pdf" class="img-fluid quarto-figure quarto-figure-center" data-fig-pos="!t" width="768">
+<img src="chapter3_files/figure-html/fig-RMB-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-RMB-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.3: Relative mean bias as a function of the experimental conditions.
@@ -433,12 +433,12 @@ Figure&nbsp;3.3: Relative mean bias as a function of the experimental conditions
 <section id="normalized-root-mean-square-error" class="level3" data-number="3.11.2">
 <h3 data-number="3.11.2" class="anchored" data-anchor-id="normalized-root-mean-square-error"><span class="header-section-number">3.11.2</span> Normalized Root Mean Square Error</h3>
 <p>The NRMSE results (<a href="#fig-NRMSE" class="quarto-xref">Figure&nbsp;<span>3.4</span></a>) show that CLES displays much larger NRMSE, dominating the scale of the plot and confirming its poorer performance in terms of stability and precision when there are differences in means between the two groups.</p>
-<div class="cell" data-layout-align="center">
+<div class="cell">
 <div class="cell-output-display">
-<div id="fig-NRMSE" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!t" data-fig-align="center">
+<div id="fig-NRMSE" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-NRMSE-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<embed src="chapter3_files/figure-html/fig-NRMSE-1.pdf" class="img-fluid quarto-figure quarto-figure-center" data-fig-pos="!t" width="768">
+<img src="chapter3_files/figure-html/fig-NRMSE-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NRMSE-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.4: Normalized relative mean square error as a function of the experimental conditions.
@@ -449,12 +449,12 @@ Figure&nbsp;3.4: Normalized relative mean square error as a function of the expe
 </div>
 <p>For this reason, we also include a second plot (<a href="#fig-NRMSEa" class="quarto-xref">Figure&nbsp;<span>3.5</span></a>) in which CLES is excluded, as its performance is considerably worse than that of the other indexes.</p>
 <p>In this comparison, Cohen’s <span class="math inline">\(d\)</span> emerges as the most stable estimator, with consistently lower NRMSE across all conditions. <span class="math inline">\(\eta_p\)</span>, instead, shows high bias when homogeneity of variance is not respected, but performs well under same variance conditions. <span class="math inline">\(\eta\)</span> performs at the level of Cohen’s <span class="math inline">\(d\)</span> in all condition but one, when the two groups come from the same empirical distribution, reflecting the bounded nature of the index.</p>
-<div class="cell" data-layout-align="center">
+<div class="cell">
 <div class="cell-output-display">
-<div id="fig-NRMSEa" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!t" data-fig-align="center">
+<div id="fig-NRMSEa" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-NRMSEa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<embed src="chapter3_files/figure-html/fig-NRMSEa-1.pdf" class="img-fluid quarto-figure quarto-figure-center" data-fig-pos="!t" width="768">
+<img src="chapter3_files/figure-html/fig-NRMSEa-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NRMSEa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.5: Normalized relative mean square error (without CLES) as a function of the experimental conditions.
@@ -467,12 +467,12 @@ Figure&nbsp;3.5: Normalized relative mean square error (without CLES) as a funct
 <section id="coverage" class="level3" data-number="3.11.3">
 <h3 data-number="3.11.3" class="anchored" data-anchor-id="coverage"><span class="header-section-number">3.11.3</span> Coverage</h3>
 <p>The 95% Coverage results (<a href="#fig-coverage" class="quarto-xref">Figure&nbsp;<span>3.6</span></a>) show how Cohen’s <span class="math inline">\(d\)</span> once more has good coverage in all scenarios, with <span class="math inline">\(\eta_p\)</span> and CLES having the worst coverage across scenarios and <span class="math inline">\(\eta\)</span> performing well in all scenarios, except in the one with <span class="math inline">\(\delta = 0\)</span>, <span class="math inline">\(\sigma = 1\)</span> and <span class="math inline">\(\alpha = 0\)</span> and the one with <span class="math inline">\(\delta = 2\)</span>, <span class="math inline">\(\sigma = 1\)</span> and <span class="math inline">\(\alpha = 10\)</span>.</p>
-<div class="cell" data-layout-align="center">
+<div class="cell">
 <div class="cell-output-display">
-<div id="fig-coverage" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="!t" data-fig-align="center">
+<div id="fig-coverage" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<embed src="chapter3_files/figure-html/fig-coverage-1.pdf" class="img-fluid quarto-figure quarto-figure-center" data-fig-pos="!t" width="768">
+<img src="chapter3_files/figure-html/fig-coverage-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3.6: Coverage 95% as a function of the experimental conditions.

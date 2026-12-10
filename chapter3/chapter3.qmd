@@ -8,7 +8,10 @@
 ```{r,echo=FALSE,warning=FALSE}
 
 library(knitr)
-opts_chunk$set(fig.width=3,fig.height=3,echo=TRUE,fig.lp="fig:",fig.align='center',prompt=FALSE,comment=NA,message=FALSE,warning=FALSE,fig.pos="!t",results="hide", cache=TRUE,dev = "tikz")
+# tikz (LaTeX labels) for the PDF; png with plotmath labels for the website
+TIKZplot <- knitr::is_latex_output()
+opts_chunk$set(fig.width=3,fig.height=3,echo=FALSE,fig.lp="fig:",fig.align='center',prompt=FALSE,comment=NA,message=FALSE,warning=FALSE,fig.pos="!t",results="hide", cache=TRUE,dev = if (TIKZplot) "tikz" else "png", dpi = 150)
+
 
 
 ```
@@ -29,13 +32,20 @@ LEVEL <- .9
 PROBS <- c( (1-LEVEL)/2,1-(1-LEVEL)/2 )
 SEED <- 1
 
-DEV <- ifelse(opts_chunk$get("dev") == "tikz", "pdf", "png")
-TIKZplot <- ifelse( opts_chunk$get("dev") == "tikz", TRUE, FALSE )  
+
 
 ```
 
 
 ```{r functions, echo=FALSE}
+
+TIKZplot <- knitr::is_latex_output()
+# labels of the four indices and of n, in the format of the active device
+IND_LABS <- if (TIKZplot) c("$d$","CL","$\\eta_p$","$\\eta$") else c("d","CL","eta_p","eta")
+lab_ind <- function(x) if (TIKZplot) x else parse(text = c(d = "italic(d)", CL = "CL", eta_p = "eta[p]", eta = "eta")[x])
+LAB_N <- if (TIKZplot) "$n$" else expression(italic(n))
+LAB_COV <- if (TIKZplot) "95\\% coverage" else "95% coverage"
+SCALES_IND <- list(ggplot2::scale_colour_discrete(labels = lab_ind), ggplot2::scale_shape_discrete(labels = lab_ind))
 
 # +++++++++++++++++++++++++++++++++
 print_comma <- function( numero ) {
@@ -444,7 +454,7 @@ $${#eq-eta}
 
 where, in the discrete case, the integer can be replaced by summation. $\eta (A,B)$ is normalized to one and when the distributions of A and B do not have points in common, meaning that $f_A (x)$ and $f_B (x)$ are disjoint, $\eta (A,B) = 0$.
 
-The computation of the index is implemented in the \texttt{overlapping} R package [@overlapping:package].
+The computation of the index is implemented in the `overlapping` R package [@overlapping:package].
 
 ## Performance Indexes for comparison
 
@@ -459,7 +469,7 @@ Consequently, we used the following performance indices:
 $$
    RMB = (1/B) \sum_b \left[ (\hat{\theta}_{bj} − \theta_j) / \theta_j \right].
 $$
-where \textcolor{red}{$B$ is the number of replications,}  $\theta_j$ is the true parameter value (i.e. the target effect size) in condition $j$ and $\hat{\theta}_{bj}$ is the estimated value in the $b$ replication for condition $j$.
+where $B$ is the number of replications, $\theta_j$ is the true parameter value (i.e. the target effect size) in condition $j$ and $\hat{\theta}_{bj}$ is the estimated value in the $b$ replication for condition $j$.
 Because this ratio expresses error relative to the magnitude of the true parameter, it produces a scale-free measure of systematic distortion. Values close to zero indicate negligible bias, and values within the $\pm 0.10$ interval are typically interpreted as acceptable. Whenever the true value $\theta_j$ equals zero, a small constant $(\epsilon = 10^{-6})$ is substituted to prevent undefined divisions, ensuring numerical stability across replications.
 
  - *Normalized root mean square error* (NRMSE) extends this scale-free approach to overall estimation error. It is simply derived from the Root Mean Square Error (RMSE) index dividing it by the empirical range of observed estimates,
@@ -491,7 +501,7 @@ ALL$true_cles <- true_CLES( ALL$true_d )
 
 In @fig-correlations reports the pairwise Pearson's correlations among the four effect size indices considered in the study (Cohen’s $d$, CLES, $\eta_p$, and $\eta$) across all `r nrow(DESIGN)` simulated conditions.
 
-```{r, dev=DEV}
+```{r}
 #| echo: false
 #| fig-width: 3
 #| fig-height: 2
@@ -701,15 +711,15 @@ BIAS <- merge( BIAS, SB[,c("ind","n","mu","sigma","alpha","NRMSE")], by = c("ind
 #| fig-height: 4
 #| fig-cap: Relative mean bias as a function of the experimental conditions. 
 
-BIAS$ind <- factor( BIAS$ind, levels = unique(BIAS$ind)[c(2,1,4,3)], labels = c("$d$","CL","$\\eta_p$","$\\eta$") )
+BIAS$ind <- factor( BIAS$ind, levels = unique(BIAS$ind)[c(2,1,4,3)], labels = IND_LABS )
 colnames(BIAS) <- gsub("mu","delta",colnames(BIAS))
 
 ggplot( BIAS, aes( n, RMB, color = ind, shape = ind ) ) +
   theme_minimal() + facet_grid( alpha ~ delta+sigma, labeller = label_both ) + geom_hline( yintercept = 0, lty = 2 ) +
   geom_hline( yintercept = c(-.1,.1), lty = 3) +  
   geom_point() + geom_line() + 
-  theme( legend.title = element_blank()) +
-  xlab("$n$")
+  theme( legend.title = element_blank()) + SCALES_IND +
+  xlab(LAB_N)
 
 
 ```
@@ -728,8 +738,8 @@ The NRMSE results (@fig-NRMSE) show that CLES displays much larger NRMSE, domina
 ggplot( BIAS, aes( n, NRMSE, color = ind, shape = ind ) ) +
   theme_minimal() + facet_grid( alpha ~ delta+sigma, labeller = label_both ) + geom_hline( yintercept = 0, lty = 2 ) +
   geom_point() + geom_line() + 
-  theme( legend.title = element_blank()) +
-  xlab("$n$")
+  theme( legend.title = element_blank()) + SCALES_IND +
+  xlab(LAB_N)
 
 
 ```
@@ -748,8 +758,8 @@ In this comparison, Cohen's $d$ emerges as the most stable estimator, with consi
 ggplot( subset( BIAS, ind != "CL" ), aes( n, NRMSE, color = ind, shape = ind ) ) +
   theme_minimal() + facet_grid( alpha ~ delta+sigma, labeller = label_both ) + geom_hline( yintercept = 0, lty = 2 ) +
   geom_point() + geom_line() + 
-  theme( legend.title = element_blank()) +
-  xlab("$n$")
+  theme( legend.title = element_blank()) + SCALES_IND +
+  xlab(LAB_N)
 
 
 
@@ -795,14 +805,14 @@ Y_coverage$mu <- COVERAGE$mu
 Y_coverage$sigma <- COVERAGE$sigma
 Y_coverage$alpha <- COVERAGE$alpha
 levels( Y_coverage$ind ) <- gsub("coverage_","",levels(Y_coverage$ind))
-Y_coverage$ind <- factor( Y_coverage$ind, levels = levels(Y_coverage$ind)[c(1,4,3,2)], labels = c("$d$","CL","$\\eta_p$", "$\\eta$") )
+Y_coverage$ind <- factor( Y_coverage$ind, levels = levels(Y_coverage$ind)[c(1,4,3,2)], labels = IND_LABS )
 colnames(Y_coverage) <- gsub("mu","delta",colnames(Y_coverage))
 
 ggplot( Y_coverage, aes( n, values, color = ind, shape = ind ) ) +
   theme_minimal() + facet_grid( alpha ~ delta+sigma, labeller = label_both ) + geom_hline( yintercept = 0, lty = 2 ) +
   geom_point() + geom_line() + 
-  theme( legend.title = element_blank()) +
-  ylab("95\\% coverage") + xlab("$n$")
+  theme( legend.title = element_blank()) + SCALES_IND +
+  ylab(LAB_COV) + xlab(LAB_N)
 
 
 ```

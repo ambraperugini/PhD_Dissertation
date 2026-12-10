@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.57">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; The Overlapping Index – PhD Dissertation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapter4/chapter4.html" rel="next">
+<link href="../chapter2/chapter2.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapter3/chapter3.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The Overlapping Index</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">PhD Dissertation</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/ambraperugini/PhD_Dissertation" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="../PhD-Dissertation.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapter1/chapter1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">The Importance of Designing a study: Critical Effect Size Values</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapter2/chapter2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Application of Critical Effect Size Values to meta-analyses</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapter3/chapter3.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The Overlapping Index</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapter4/chapter4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Sensitivity of the Overlapping Index to kernel and band width choices</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapter5/chapter5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Permutation Test applied to the overlapping Index</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../discussion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discussion</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-importance-of-assumptions-and-deviations-from-normality" id="toc-the-importance-of-assumptions-and-deviations-from-normality" class="nav-link active" data-scroll-target="#the-importance-of-assumptions-and-deviations-from-normality"><span class="header-section-number">3.1</span> The importance of assumptions and deviations from normality</a></li>
+  <li><a href="#effect-sizes-comparison-under-non-normality" id="toc-effect-sizes-comparison-under-non-normality" class="nav-link" data-scroll-target="#effect-sizes-comparison-under-non-normality"><span class="header-section-number">3.2</span> Effect Sizes comparison under non-normality</a></li>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction"><span class="header-section-number">3.3</span> Introduction</a></li>
+  <li><a href="#the-simulation-study" id="toc-the-simulation-study" class="nav-link" data-scroll-target="#the-simulation-study"><span class="header-section-number">3.4</span> The Simulation Study</a></li>
+  <li><a href="#data-generation" id="toc-data-generation" class="nav-link" data-scroll-target="#data-generation"><span class="header-section-number">3.5</span> Data Generation</a></li>
+  <li><a href="#simulation-design" id="toc-simulation-design" class="nav-link" data-scroll-target="#simulation-design"><span class="header-section-number">3.6</span> Simulation design</a></li>
+  <li><a href="#definition-of-effect-sizes" id="toc-definition-of-effect-sizes" class="nav-link" data-scroll-target="#definition-of-effect-sizes"><span class="header-section-number">3.7</span> Definition of Effect sizes</a>
+  <ul class="collapse">
+  <li><a href="#cohens-d" id="toc-cohens-d" class="nav-link" data-scroll-target="#cohens-d"><span class="header-section-number">3.7.1</span> Cohen’s <span class="math inline">\(d\)</span>:</a></li>
+  <li><a href="#common-language-effect-size-cles" id="toc-common-language-effect-size-cles" class="nav-link" data-scroll-target="#common-language-effect-size-cles"><span class="header-section-number">3.7.2</span> Common Language Effect Size (CLES):</a></li>
+  <li><a href="#parametric-overlapping" id="toc-parametric-overlapping" class="nav-link" data-scroll-target="#parametric-overlapping"><span class="header-section-number">3.7.3</span> Parametric Overlapping:</a></li>
+  <li><a href="#non-parametric-overlapping" id="toc-non-parametric-overlapping" class="nav-link" data-scroll-target="#non-parametric-overlapping"><span class="header-section-number">3.7.4</span> Non-Parametric Overlapping</a></li>
+  </ul></li>
+  <li><a href="#performance-indexes-for-comparison" id="toc-performance-indexes-for-comparison" class="nav-link" data-scroll-target="#performance-indexes-for-comparison"><span class="header-section-number">3.8</span> Performance Indexes for comparison</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results"><span class="header-section-number">3.9</span> Results</a></li>
+  <li><a href="#descriptive-statistics" id="toc-descriptive-statistics" class="nav-link" data-scroll-target="#descriptive-statistics"><span class="header-section-number">3.10</span> Descriptive statistics</a></li>
+  <li><a href="#performance-indexes" id="toc-performance-indexes" class="nav-link" data-scroll-target="#performance-indexes"><span class="header-section-number">3.11</span> Performance Indexes</a>
+  <ul class="collapse">
+  <li><a href="#relative-mean-bias-rmb" id="toc-relative-mean-bias-rmb" class="nav-link" data-scroll-target="#relative-mean-bias-rmb"><span class="header-section-number">3.11.1</span> Relative Mean Bias (RMB)</a></li>
+  <li><a href="#normalized-root-mean-square-error" id="toc-normalized-root-mean-square-error" class="nav-link" data-scroll-target="#normalized-root-mean-square-error"><span class="header-section-number">3.11.2</span> Normalized Root Mean Square Error</a></li>
+  <li><a href="#coverage" id="toc-coverage" class="nav-link" data-scroll-target="#coverage"><span class="header-section-number">3.11.3</span> Coverage</a></li>
+  </ul></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion"><span class="header-section-number">3.12</span> Discussion</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">3.13</span> Conclusion</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The Overlapping Index</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-importance-of-assumptions-and-deviations-from-normality" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="the-importance-of-assumptions-and-deviations-from-normality"><span class="header-section-number">3.1</span> The importance of assumptions and deviations from normality</h2>
+</section>
+<section id="effect-sizes-comparison-under-non-normality" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="effect-sizes-comparison-under-non-normality"><span class="header-section-number">3.2</span> Effect Sizes comparison under non-normality</h2>
+</section>
+<section id="introduction" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="introduction"><span class="header-section-number">3.3</span> Introduction</h2>
+<p>Researchers often behave as if a single number could capture the entire contrast between two empirical worlds. In psychological research, standardized effect size metrics are ubiquitous. As suggested by <span class="citation" data-cites="lakens:2013">Lakens (<a href="../references.html#ref-lakens:2013" role="doc-biblioref">2013</a>)</span>, Cohen’s <span class="math inline">\(d\)</span> is “the most widely used effect size in psychological research” and is routinely used in meta-analyses aggregating group differences. As proposed by <span class="citation" data-cites="mcgraw+wong:1992">McGraw and Wong (<a href="../references.html#ref-mcgraw+wong:1992" role="doc-biblioref">1992</a>)</span> and <span class="citation" data-cites="mastrich:2021">Mastrich (<a href="../references.html#ref-mastrich:2021" role="doc-biblioref">2021</a>)</span>, the Common Language Effect Size (CLES) is “an appealing index of effect size,” offering an intuitive interpretation in terms of probabilities of superiority. In their standard parametric form, both Cohen’s <span class="math inline">\(d\)</span> and CLES answer to the distance between means under assumptions of smooth, symmetric, and homoscedastic distributions. Under those conditions, variance does not rebel, and tails do not bend.</p>
+<p>Yet the distributions underlying psychological data rarely obey this ideal. Even in purely simulated scenarios, once asymmetry, variance heterogeneity, and modest or large mean shifts are introduced, the data no longer present a single clean contrast in location. Skewed distributions, heavy right tails, and unequal dispersions create conditions where the “same” effect, expressed as a standardized mean difference, may emerge from very different shapes. Metrics that compress the entire contrast into a standardized difference in means can then misrepresent how groups truly diverge: they may be accurate about a central shift while remaining blind to the structure of the tails or to the degree of overlap between distributions.</p>
+<p>These distributional concerns are especially relevant in cognitive and clinical research. Reaction-time (RT) data in cognitive tasks are typically right-skewed and long-tailed, a pattern repeatedly documented in memory and attention paradigms <span class="citation" data-cites="Osmon:2018">(<a href="../references.html#ref-Osmon:2018" role="doc-biblioref">Osmon 2018</a>)</span>. Although effect sizes are often computed on participant-level summaries of RT (e.g., mean or slope across trials), these summaries can still retain marked asymmetry and heteroscedasticity, especially with limited trials, outliers, or strong individual differences. When group variances differ, alternative standardized mean difference indices have been proposed <span class="citation" data-cites="morris2008estimating">(<a href="../references.html#ref-morris2008estimating" role="doc-biblioref">Morris 2008</a>)</span> to capture a location shift, yet they may miss diagnostically meaningful differences that reside in the tails or in other shape features of the distributions. More generally, effect-size measures that explicitly incorporate distributional similarity can register divergences that are not reducible to mean differences, including cases in which group means are similar but distributions differ in skewness or dispersion.</p>
+<p>A similar motivation applies in clinical psychology, where symptom distributions are often non-normal and characterized by floor effects in non-clinical samples and heavy right tails in clinical populations <span class="citation" data-cites="RubioAparicio:2018 Haqiqatkhah:2023">(<a href="../references.html#ref-RubioAparicio:2018" role="doc-biblioref">Rubio-Aparicio et al. 2018</a>; <a href="../references.html#ref-Haqiqatkhah:2023" role="doc-biblioref">Haqiqatkhah, Ryan, and Hamaker 2023</a>)</span>. Under these conditions, asymmetric dispersion can inflate pooled variance, potentially attenuating standardized mean differences and related <span class="math inline">\(d\)</span>-based indices <span class="citation" data-cites="Sun:2020">(<a href="../references.html#ref-Sun:2020" role="doc-biblioref">Sun and Cheung 2020</a>)</span>. Taken together, these empirical settings motivate evaluating distribution-sensitive measures alongside classical mean-based effect sizes, with the goal of clarifying when <span class="math inline">\(d\)</span>-derived indices remain adequate and when distribution-level information provides complementary insight into group separation <span class="citation" data-cites="Hanel:2019">(<a href="../references.html#ref-Hanel:2019" role="doc-biblioref">Hanel and Mehler 2019</a>)</span>.</p>
+<p>These considerations motivate the present investigation, which evaluates classical mean-based indices alongside a distribution-sensitive alternative, the Overlapping Index. As defined by <span class="citation" data-cites="pastore+calcagni:2019">M. Pastore and Calcagnì (<a href="../references.html#ref-pastore+calcagni:2019" role="doc-biblioref">2019</a>)</span>, the Overlapping Index (<span class="math inline">\(\eta\)</span>) formalizes a distribution-sensitive perspective by quantifying how much two empirical density functions intersect. Unlike parametric overlap measures derived from Cohen’s <span class="math inline">\(d\)</span> (such as the Parametric Overlap, <span class="math inline">\(\eta_p\)</span>), <span class="math inline">\(\eta\)</span> does not rely on normality or equal variances and can register differences that live in skewness, kurtosis, or tail behavior.</p>
+<p>Rather than assuming that mean-based indices suffice in all psychological data scenarios, we systematically examine how <span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>, and the distribution-sensitive <span class="math inline">\(\eta\)</span> behave under controlled violations of symmetry and variance homogeneity. By embedding these indices within a common simulation framework, we aim to clarify when classical mean-based metrics remain adequate and when distribution-based overlap measures provide complementary or superior information.</p>
+<p>The present work compares the aforementioned four metrics: Cohen’s <span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>, and <span class="math inline">\(\eta\)</span>. Cohen’s <span class="math inline">\(d\)</span> represents a standardized mean difference, expressing the distance between group means in units of pooled standard deviation. The Common Language Effect Size (CLES) can be expressed as a probability of superiority and, under normality, is a deterministic monotonic transformation of <span class="math inline">\(d\)</span>. Likewise, the parametric overlap coefficient (<span class="math inline">\(\eta_p\)</span>) is mathematically derived from <span class="math inline">\(d\)</span> under the assumption of normality and equal variances. Thus, <span class="math inline">\(d\)</span>, CLES, and <span class="math inline">\(\eta_p\)</span> encode essentially the same information in different scales. In contrast, the nonparametric overlapping index <span class="math inline">\(\eta\)</span> estimates the shared area between empirical density functions and does not rely on parametric information. Unlike <span class="math inline">\(d\)</span>-based indices, <span class="math inline">\(\eta\)</span> is sensitive to differences in skewness, kurtosis, and tail structure.</p>
+<p>From a theoretical perspective, the four indices considered here fall into two conceptual families. Cohen’s <span class="math inline">\(d\)</span> represents a standardized difference in means, and both the Common Language Effect Size (CLES) and the parametric overlap coefficient (<span class="math inline">\(\eta_p\)</span>) are deterministic transformations of <span class="math inline">\(d\)</span> under normality. Consequently, when distributions are symmetric and homoscedastic, <span class="math inline">\(d\)</span>, CLES, and <span class="math inline">\(\eta_p\)</span> encode the same underlying quantity: a location shift expressed on different scales. Their numerical values are therefore monotonically related and highly correlated by construction.</p>
+<p>In contrast, the nonparametric overlapping index <span class="math inline">\(\eta\)</span> estimates the shared area between the empirical density functions of the two groups. Rather than summarizing a shift in central tendency, it quantifies distributional similarity directly and remains sensitive to differences in skewness, kurtosis, and tail structure. Thus, while <span class="math inline">\(d\)</span>-based measures focus on standardized mean separation, <span class="math inline">\(\eta\)</span> captures the overall configuration of the distributions.</p>
+<p>Under approximate normality and variance homogeneity, the three <span class="math inline">\(d\)</span>-based indices should behave similarly both descriptively and inferentially. However, when distributions deviate from symmetry or exhibit heteroscedasticity, indices derived from <span class="math inline">\(d\)</span> may remain mathematically linked yet differ in bias, precision, or coverage, and the distribution-sensitive <span class="math inline">\(\eta\)</span> may capture aspects of divergence not reflected in mean-based metrics.</p>
+<p>The evaluation of the four indices will be carried out across a controlled set of non-normality scenarios generated from skew-normal distributions. By systematically varying mean differences, variance ratios, skewness, and sample sizes, and by computing all four indices on the same simulated datasets, we examine both how strongly they agree in practice and how well they recover the underlying population contrasts. We evaluate their behavior through Relative Mean Bias, Normalized Root Mean Square Error, and Coverage, thereby assessing not only the magnitude each index reports but also its bias, stability, and inferential reliability under violations of normality and homoscedasticity. These results reveal when classical, mean-based storytellers (<span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>) essentially retell the same narrative, and when the distribution-based <span class="math inline">\(\eta\)</span> instead traces a distinct contour of difference, grounded in how much the two distributions truly overlap rather than in how far apart their means appear. In this sense, Cohen’s <span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>, and <span class="math inline">\(\eta\)</span> can be regarded as four different storytellers: some summarizing only where the centers lie, others attending to how far and how often the distributions diverge in their shapes.</p>
+<p>Of notice, the simulation-based approach is useful because it allows the evaluation of effect-size indices under fully controlled conditions, where the data-generating mechanisms are explicitly known and can be manipulated independently. As emphasized in the broader methodological literature on model assessment and inference <span class="citation" data-cites="akaike:1973 burnham+anderson:2002 wagenmakers+farrell:2004">(<a href="../references.html#ref-akaike:1973" role="doc-biblioref">Akaike 1973</a>; <a href="../references.html#ref-burnham+anderson:2002" role="doc-biblioref">Burnham and Anderson 2002</a>; <a href="../references.html#ref-wagenmakers+farrell:2004" role="doc-biblioref">Wagenmakers and Farrell 2004</a>)</span>, the simulation provides a principled way to examine how estimators behave when data generating conditions depart from mere differences in mean and variance is not homogeneous between groups. By varying mean differences, variance ratios, skewness, kurtosis, and sample sizes, simulations make it possible to quantify bias, precision, and robustness in ways that real datasets that are necessarily, limited, idiosyncratic, and often confounded cannot support. This framework exposes each metric to the kinds of distributional structures that typify psychological data, revealing where classical indices remain stable and where they fail. In this sense, the simulation functions as an empirical stress test, offering a clearer view of the operating characteristics of Cohen’s <span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>, and <span class="math inline">\(\eta\)</span> across the proposed landscape of plausible data-generating scenarios.</p>
+</section>
+<section id="the-simulation-study" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="the-simulation-study"><span class="header-section-number">3.4</span> The Simulation Study</h2>
+</section>
+<section id="data-generation" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="data-generation"><span class="header-section-number">3.5</span> Data Generation</h2>
+<p>The simulation generates data sets from density distributions in different scenarios. In particular, we used the Skew-Normal distribution <span class="citation" data-cites="azzalini:1985">(<a href="../references.html#ref-azzalini:1985" role="doc-biblioref">Azzalini 1985</a>)</span>, which is defined in the following way: given <span class="math inline">\(\xi \in \mathbb{R}\)</span>, <span class="math inline">\(\omega \in \mathbb{R}^{+}\)</span> and <span class="math inline">\(\alpha \in \mathbb{R}\)</span>, then for <span class="math inline">\(y \in \mathbb{R}\)</span> we have</p>
+<p><span id="eq-skewnormal"><span class="math display">\[
+\mathcal{SN}(y|\xi, \omega, \alpha)
+  = \frac{1}{\omega \sqrt{2\pi}}
+    \exp\left[
+       -\frac{1}{2}\left( \frac{y-\xi}{\omega} \right)^2
+    \right]
+    \left[
+      1 + \text{erf}\left(
+           \alpha \left( \frac{y-\xi}{\omega\sqrt{2}} \right)
+      \right)
+    \right]
+\tag{3.1}\]</span></span></p>
+<p>in which</p>
+<p><span id="eq-erf"><span class="math display">\[
+\text{erf}(z)
+  = \frac{2}{\sqrt{\pi}} \int_{0}^{z} e^{-t^2}\, dt
+\tag{3.2}\]</span></span></p>
+<p>is the <em>error function</em>.</p>
+<p><span class="math inline">\(\xi\)</span> is the location parameter, <span class="math inline">\(\omega\)</span> is the scale parameter and <span class="math inline">\(\alpha\)</span> is related to the skewness of the distribution. The case in which <span class="math inline">\(\xi = 0\)</span>, <span class="math inline">\(\omega = 1\)</span> and <span class="math inline">\(\alpha = 0\)</span> corresponds to the standard normal distribution. This distribution has been chosen to generate the data as it allows to model both the distance between means (the effect size), symmetry and variance. Consequently, it is optimal for our purpose as it allows us to have control over the parameters of mean, variance, skewness and kurtosis.</p>
+<p>Mean and variance of the Skew-Normal are respectively:</p>
+<p><span id="eq-musigmaSN"><span class="math display">\[
+\begin{aligned}
+\mu &amp;= \xi + \omega \gamma \sqrt{2/\pi} \\
+\sigma^2 &amp;= \omega^2 \left[1 - \frac{2\gamma^2}{\pi}\right]
+\end{aligned}
+\tag{3.3}\]</span></span></p>
+<p>in which <span class="math inline">\(\gamma = \alpha / \sqrt{1 + \alpha^2}\)</span>.</p>
+<p>Based on <a href="#eq-musigmaSN" class="quarto-xref">Equation&nbsp;<span>3.3</span></a> we can determine the values to assign to the parameters <span class="math inline">\(\xi\)</span> and <span class="math inline">\(\omega\)</span> as functions of <span class="math inline">\(\mu\)</span> and <span class="math inline">\(\sigma\)</span> with:</p>
+<p><span id="eq-xiomegaSN"><span class="math display">\[
+\begin{aligned}
+\xi &amp;= \mu - \omega \gamma \sqrt{2/\pi} \\
+\omega &amp;= \sqrt{\frac{\sigma^2}{1 - (2\gamma^2)/\pi}}
+\end{aligned}
+\tag{3.4}\]</span></span></p>
+</section>
+<section id="simulation-design" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="simulation-design"><span class="header-section-number">3.6</span> Simulation design</h2>
+<p>The experiment consists of comparing two samples. We generated the first sample from <span class="math inline">\(\mathcal{SN}(0,1,0)\)</span>, which corresponds to a Standard Normal distribution with mean 0 and variance 1. We generated the second sample from <span class="math inline">\(\mathcal{SN}(\xi,\omega,\alpha)\)</span>, where the parameters are manipulated to produce specific differences in means (<span class="math inline">\(\delta\)</span>), standard deviations (<span class="math inline">\(\sigma\)</span>), and skewness (<span class="math inline">\(\alpha\)</span>) between the two populations. The choice of generating the first sample always from a Standard Normal distribution and to vary the second sample is made to keep under control the number of scenarios.</p>
+<p>Overall, the experimental design comprises 8 scenarios. In each scenario, the first sample remains fixed as <span class="math inline">\(\mathcal{SN}(0,1,0) \equiv N(0,1)\)</span>, while the second sample is defined by the following parameter settings:</p>
+<ul>
+<li><p><span class="math inline">\(\mu\)</span> = 0, 2; mean of the second population. As the first sample always comes from a population with a mean of 0, this parameter — the mean of the population from which the second sample is drawn — also represents the true difference between the means. Consequently, in the following sections of the paper we refers to this parameter as <span class="math inline">\(\delta\)</span>;</p></li>
+<li><p><span class="math inline">\(\sigma\)</span> = 1, 5; standard deviation of the second population;</p></li>
+<li><p><span class="math inline">\(\alpha\)</span> = 0, 10; asymmetry varies in the second group;</p></li>
+<li><p><span class="math inline">\(n\)</span> = 10, 50, 100, 300, 500, 1000; sample size, equal in the two samples.</p></li>
+</ul>
+<p><a href="#fig-simulation" class="quarto-xref">Figure&nbsp;<span>3.1</span></a> displays the experimental scenarios: the black curves correspond to the first population, consistently modeled as <span class="math inline">\(\mathcal{SN}(0,1,0) \equiv N(0,1)\)</span>, whereas the red curves represent the second population <span class="math inline">\(\mathcal{SN}(\xi,\omega,\alpha)\)</span>. The vertical dashed lines indicate the means of these second distributions and also the mean difference, <span class="math inline">\(\delta\)</span>. Here <span class="math inline">\(\delta\)</span> is the mean difference and <span class="math inline">\(\sigma\)</span> is the target SD of the second population; when <span class="math inline">\(\alpha\neq0\)</span>, the skew-normal location and scale <span class="math inline">\((\xi,\omega)\)</span> differ from the mean and standard deviation and are obtained by transforming <span class="math inline">\((\delta,\sigma,\alpha)\)</span> using <a href="#eq-xiomegaSN" class="quarto-xref">Equation&nbsp;<span>3.4</span></a>.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-simulation" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-simulation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="chapter3_files/figure-html/fig-simulation-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-simulation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.1: Representation of the simulation. In each panel, the black curves correspond to the first population <span class="math inline">\(\mathcal{SN}(0,1,0) \equiv N(0,1)\)</span>, while the red curves correspond to the second population <span class="math inline">\(\mathcal{SN}(\xi,\omega,\alpha)\)</span>.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>For each of the 8 conditions we generated 2000 couples of independent samples and performed the analysis. On these generated data, for each combination <span class="math inline">\(\delta\times\sigma\times\alpha\times n\)</span>, we computed the following effect sizes:</p>
+<ul>
+<li><p>Cohen’s <span class="math inline">\(d\)</span></p></li>
+<li><p>Common Language Effect Size (CLES).</p></li>
+<li><p>Two kinds of Overlapping Coefficient:</p>
+<ol type="1">
+<li><em>Parametric</em> (<span class="math inline">\(\eta_p\)</span>)</li>
+<li><em>Non-parametric</em> (<span class="math inline">\(\eta\)</span>).</li>
+</ol></li>
+</ul>
+</section>
+<section id="definition-of-effect-sizes" class="level2" data-number="3.7">
+<h2 data-number="3.7" class="anchored" data-anchor-id="definition-of-effect-sizes"><span class="header-section-number">3.7</span> Definition of Effect sizes</h2>
+<section id="cohens-d" class="level3" data-number="3.7.1">
+<h3 data-number="3.7.1" class="anchored" data-anchor-id="cohens-d"><span class="header-section-number">3.7.1</span> Cohen’s <span class="math inline">\(d\)</span>:</h3>
+<p>The Cohen’s <span class="math inline">\(d\)</span> is an effect size that standardizes differences in means between groups or conditions <span class="citation" data-cites="Cohen:1988">(<a href="../references.html#ref-Cohen:1988" role="doc-biblioref">Cohen 1988</a>)</span>. This index theoretically ranges from 0 to <span class="math inline">\(+\infty\)</span> (for differences in one direction) or <span class="math inline">\(-\infty\)</span> to 0 (for the opposite direction), but in practice, values rarely exceed a range of -3 to +3. A value of 0 indicates identical group means, whereas larger absolute values indicate greater centroid distance. In the simulated scenarios, it is appropriate to apply the between groups formula:</p>
+<p><span id="eq-d"><span class="math display">\[
+d = \frac{\bar{X}_1 - \bar{X}_2}{s_p}
+\tag{3.5}\]</span></span></p>
+<p>where <span class="math inline">\({s_p}\)</span> is the pooled standard deviation defined as <span class="math inline">\(s_p = \sqrt{\frac{(n_1 - 1)s_1^{2} + (n_2 - 1)s_2^{2}}{n_1 + n_2 - 2}}\)</span>.</p>
+</section>
+<section id="common-language-effect-size-cles" class="level3" data-number="3.7.2">
+<h3 data-number="3.7.2" class="anchored" data-anchor-id="common-language-effect-size-cles"><span class="header-section-number">3.7.2</span> Common Language Effect Size (CLES):</h3>
+<p>CLES represents the probability that a randomly selected observation from one group will exceed a randomly selected observation from the other group <span class="citation" data-cites="mcgraw+wong:1992">(<a href="../references.html#ref-mcgraw+wong:1992" role="doc-biblioref">McGraw and Wong 1992</a>)</span>. This index ranges from 0 to 1, with a value of 0.50 indicating complete overlap (no effect), values above 0.50 favoring one group, and below 0.50 favoring the other. Calculated from data the formula is:</p>
+<p><span id="eq-CLdata"><span class="math display">\[
+CL = \frac{N_1}{N_1+N_0}
+\tag{3.6}\]</span></span></p>
+<p>in which <span class="math inline">\(N_1\)</span> indicates the number of ordered pairs in which the first observation is greater than the second, and <span class="math inline">\(N_0\)</span> the number of ordered pairs in which the first observation is smaller than the second.</p>
+<p>It can be also calculated as a function of Cohen’s <span class="math inline">\(d\)</span>, <span class="math inline">\(\Phi\)</span> is the normal cumulative distribution function:</p>
+<p><span id="eq-CL"><span class="math display">\[
+CL = \Phi(|d|/\sqrt{2})
+\tag{3.7}\]</span></span></p>
+</section>
+<section id="parametric-overlapping" class="level3" data-number="3.7.3">
+<h3 data-number="3.7.3" class="anchored" data-anchor-id="parametric-overlapping"><span class="header-section-number">3.7.3</span> Parametric Overlapping:</h3>
+<p>The concept of overlap refers to the shared area between two or more probability density functions. It provides an intuitive measure for assessing the degree of similarity or difference between samples or populations characterized by their distributions. When two populations (or samples) exhibit a high degree of overlap in their distribution functions, it suggests a strong similarity between them. Conversely, minimal overlap indicates substantial differences.</p>
+<p>The <em>parametric</em> version of the Overlapping coefficient can be derived from Cohen’s <span class="math inline">\(d\)</span> as follows:</p>
+<p><span id="eq-OV"><span class="math display">\[
+\eta_p = 2\Phi(-|d|/2)
+\tag{3.8}\]</span></span> where <span class="math inline">\(\Phi\)</span> is the normal cumulative distribution function.</p>
+</section>
+<section id="non-parametric-overlapping" class="level3" data-number="3.7.4">
+<h3 data-number="3.7.4" class="anchored" data-anchor-id="non-parametric-overlapping"><span class="header-section-number">3.7.4</span> Non-Parametric Overlapping</h3>
+<p>The <em>non-parametric</em> version (<span class="math inline">\(\eta\)</span>) is computed using a kernel approach and serves as a distribution-free approximation of <span class="math inline">\(\eta_p\)</span>. The Overlapping Index defines the area intersected by two or more empirical density functions <span class="citation" data-cites="pastore+calcagni:2019">(<a href="../references.html#ref-pastore+calcagni:2019" role="doc-biblioref">M. Pastore and Calcagnì 2019</a>)</span>. This index varies from zero (complete disjointment) to one (complete overlap) and can be considered an index of similarity between groups/conditions.</p>
+<p>Assuming two probability density functions <span class="math inline">\(f_A (x)\)</span> and <span class="math inline">\(f_B (x)\)</span>, the Overlapping Index <span class="math inline">\(\eta: \mathbb{R}^n \times \mathbb{R}^n \to [0,1]\)</span> is formally defined in the following way:</p>
+<p><span id="eq-eta"><span class="math display">\[
+\eta(A,B) = \int_{\mathbb{R}^n} \min\{ f_A(x),\, f_B(x) \}\, dx
+\tag{3.9}\]</span></span></p>
+<p>where, in the discrete case, the integer can be replaced by summation. <span class="math inline">\(\eta (A,B)\)</span> is normalized to one and when the distributions of A and B do not have points in common, meaning that <span class="math inline">\(f_A (x)\)</span> and <span class="math inline">\(f_B (x)\)</span> are disjoint, <span class="math inline">\(\eta (A,B) = 0\)</span>.</p>
+<p>The computation of the index is implemented in the <code>overlapping</code> R package <span class="citation" data-cites="overlapping:package">(<a href="../references.html#ref-overlapping:package" role="doc-biblioref">Massimiliano Pastore et al. 2024</a>)</span>.</p>
+</section>
+</section>
+<section id="performance-indexes-for-comparison" class="level2" data-number="3.8">
+<h2 data-number="3.8" class="anchored" data-anchor-id="performance-indexes-for-comparison"><span class="header-section-number">3.8</span> Performance Indexes for comparison</h2>
+<p>In order to compare effect size estimators performance across conditions, we selected performance indices that are scale-free, that is, not sensitive to the magnitude or range of the underlying effect size. This choice is important because Cohen’s <span class="math inline">\(d\)</span> is unbounded and can take any real value, whereas the other indexes of interest are bounded between 0 and 1. As a consequence, performance measures defined on the raw scale would not be directly comparable across scenarios.</p>
+<p>In contrast, the nonparametric overlap index targets the distributional overlap <span class="math inline">\(\eta_j=\int_{\mathbb{R}^n}  \min [f_1 (x),f_2 (x)] dx\)</span> where <span class="math inline">\(f_1\)</span> is the <span class="math inline">\(\mathcal{N}(0,1)\)</span> density and <span class="math inline">\(f_2\)</span> is the skew-normal density under condition <span class="math inline">\(j\)</span>. Performance indices (RMB, NRMSE, Coverage) therefore quantify how well each estimator recovers its own <span class="math inline">\(\theta_j\)</span> across Monte Carlo replications.</p>
+<p>Consequently, we used the following performance indices:</p>
+<ul>
+<li><p><strong>Relative mean bias</strong> (RMB) captures the average proportional deviation between an estimator and its population value across Monte Carlo replications. It is defined as <span class="math display">\[
+RMB = (1/B) \sum_b \left[ (\hat{\theta}_{bj} − \theta_j) / \theta_j \right].
+\]</span> where <span class="math inline">\(B\)</span> is the number of replications, <span class="math inline">\(\theta_j\)</span> is the true parameter value (i.e.&nbsp;the target effect size) in condition <span class="math inline">\(j\)</span> and <span class="math inline">\(\hat{\theta}_{bj}\)</span> is the estimated value in the <span class="math inline">\(b\)</span> replication for condition <span class="math inline">\(j\)</span>. Because this ratio expresses error relative to the magnitude of the true parameter, it produces a scale-free measure of systematic distortion. Values close to zero indicate negligible bias, and values within the <span class="math inline">\(\pm 0.10\)</span> interval are typically interpreted as acceptable. Whenever the true value <span class="math inline">\(\theta_j\)</span> equals zero, a small constant <span class="math inline">\((\epsilon = 10^{-6})\)</span> is substituted to prevent undefined divisions, ensuring numerical stability across replications.</p></li>
+<li><p><em>Normalized root mean square error</em> (NRMSE) extends this scale-free approach to overall estimation error. It is simply derived from the Root Mean Square Error (RMSE) index dividing it by the empirical range of observed estimates, <span class="math display">\[
+NRMSE = RMSE / (max(obs) − min(obs)),
+\]</span></p></li>
+</ul>
+<p>where <span class="math inline">\(\max(\mathrm{obs})-\min(\mathrm{obs})\)</span> is the empirical range of the <span class="math inline">\(B\)</span> estimates <span class="math inline">\(\{\hat{\theta}_{bj}\}_{b=1}^{B}\)</span> under condition <span class="math inline">\(j\)</span> and RMSE is:</p>
+<p><span class="math display">\[
+\mathrm{RMSE}=\sqrt{\frac{1}{B}\sum_{b=1}^{B}\left(\hat{\theta}_{bj}-\theta_j\right)^2},
+\]</span> where <span class="math inline">\(B\)</span> is the number of replications, <span class="math inline">\(\hat{\theta}_{bj}\)</span> is the estimate in replication <span class="math inline">\(b\)</span> under condition <span class="math inline">\(j\)</span>, and <span class="math inline">\(\theta_j\)</span> is the corresponding true value of the effect size. As with RMB, lower values indicate better performance.</p>
+<ul>
+<li><strong>Coverage</strong> evaluates whether the inferential procedure is properly calibrated. For each condition <span class="math inline">\(j\)</span> and each replicate, we compute 95% confidence interval (CI) for the target effect size parameter <span class="math inline">\(\theta_j\)</span> and record whether it contains the corresponding true value. Empirical coverage is then the proportion of replicates for which <span class="math inline">\(\theta_j \in \mathrm{CI}\)</span>. In our implementation, 95% CIs for Cohen’s <span class="math inline">\(d\)</span> are obtained using the noncentrality parameter method. For the nonparametric overlap <span class="math inline">\(\eta\)</span>, we use a percentile bootstrap CI, taking the <span class="math inline">\(2.5^{th}\)</span> and <span class="math inline">\(97.5^{th}\)</span> percentiles of the bootstrap distribution. For CLES and the parametric overlap, both defined as deterministic transformations of <span class="math inline">\(d\)</span>, confidence intervals are obtained by applying the respective transformation to the lower and upper bounds of the 95% CI for <span class="math inline">\(d\)</span>. Specifically, with <span class="math inline">\([d_{\text{low}}, d_{\text{high}}]\)</span> denoting the CI for <span class="math inline">\(d\)</span>, the CI for CLES, defined as <span class="math inline">\(\mathrm{CLES}=\Phi(|d|/\sqrt{2})\)</span>, is obtained by evaluating this expression at <span class="math inline">\(d_{\text{low}}\)</span> and <span class="math inline">\(d_{\text{high}}\)</span>. Likewise, for the parametric overlap <span class="math inline">\(\eta_p = 2\Phi(-|d|/2)\)</span>, the interval is obtained by evaluating the same function at the CI bounds of <span class="math inline">\(d\)</span> (with endpoints ordered appropriately due to monotonicity).</li>
+</ul>
+<p>Note that, other traditional indices such as Absolute Mean Bias, Mean Square Error, and RMSE are less suitable in this context because they remain scale-dependent. The relative and normalized metrics above resolve this limitation by expressing accuracy on a common proportional scale.</p>
+</section>
+<section id="results" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="results"><span class="header-section-number">3.9</span> Results</h2>
+</section>
+<section id="descriptive-statistics" class="level2" data-number="3.10">
+<h2 data-number="3.10" class="anchored" data-anchor-id="descriptive-statistics"><span class="header-section-number">3.10</span> Descriptive statistics</h2>
+<p>In <a href="#fig-correlations" class="quarto-xref">Figure&nbsp;<span>3.2</span></a> reports the pairwise Pearson’s correlations among the four effect size indices considered in the study (Cohen’s <span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>, and <span class="math inline">\(\eta\)</span>) across all 48 simulated conditions.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-correlations" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-correlations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="chapter3_files/figure-html/fig-correlations-1.png" class="img-fluid figure-img" width="288">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-correlations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.2: Pairwise Pearson’s correlation between indexes. <span class="math inline">\(d\)</span> = Cohen’s <span class="math inline">\(d\)</span>, CL = Common Language Effect Size, <span class="math inline">\(\eta_p\)</span> = paranetric overlap, <span class="math inline">\(\eta\)</span> = nonparametric overlap
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The <a href="#fig-correlations" class="quarto-xref">Figure&nbsp;<span>3.2</span></a> have a very clear pattern, with Cohen’s <span class="math inline">\(d\)</span>, CLES and <span class="math inline">\(\eta_p\)</span> showing very high correlations between each other, exceeding 0.90. In contrast, <span class="math inline">\(\eta\)</span> has only moderate correlation with those three indexes, ranging from 0.43 to 0.58, suggesting that <span class="math inline">\(\eta\)</span> reflects a more distinct component of the data. Taken together, these findings indicate that Cohen’s <span class="math inline">\(d\)</span>, CLES and <span class="math inline">\(\eta_p\)</span> capture highly overlapping information about group differences, while <span class="math inline">\(\eta\)</span> provides a partially independent characterization of the effect, in line with the nature of the effect size that takes into consideration the shape of the distribution.</p>
+</section>
+<section id="performance-indexes" class="level2" data-number="3.11">
+<h2 data-number="3.11" class="anchored" data-anchor-id="performance-indexes"><span class="header-section-number">3.11</span> Performance Indexes</h2>
+<p>To evaluate the performance of the four effect sizes, we examined their Relative Mean Bias (RMB), Normalized Root Mean Square Error (NRMSE), and Coverage across all simulated scenarios.</p>
+<section id="relative-mean-bias-rmb" class="level3" data-number="3.11.1">
+<h3 data-number="3.11.1" class="anchored" data-anchor-id="relative-mean-bias-rmb"><span class="header-section-number">3.11.1</span> Relative Mean Bias (RMB)</h3>
+<p><a href="#fig-RMB" class="quarto-xref">Figure&nbsp;<span>3.3</span></a> shows the RMB for each index as a function of sample size and under different experimental conditions. Overall, <span class="math inline">\(\eta\)</span> and Cohen’s <span class="math inline">\(d\)</span> display the lowest bias, with values consistently close to zero across all conditions. CLES also exhibits relatively low bias across scenarios with equal means, but shows biased estimates when there is difference in means (<span class="math inline">\(\delta = 2\)</span>). In the opposite way, <span class="math inline">\(\eta_p\)</span> shows unbiased estimates under same variance (<span class="math inline">\(\sigma = 1\)</span>) and biased estimates when variance is non-homogeneous between the two groups (<span class="math inline">\(\sigma = 5\)</span>).</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-RMB" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-RMB-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="chapter3_files/figure-html/fig-RMB-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-RMB-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.3: Relative mean bias as a function of the experimental conditions.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="normalized-root-mean-square-error" class="level3" data-number="3.11.2">
+<h3 data-number="3.11.2" class="anchored" data-anchor-id="normalized-root-mean-square-error"><span class="header-section-number">3.11.2</span> Normalized Root Mean Square Error</h3>
+<p>The NRMSE results (<a href="#fig-NRMSE" class="quarto-xref">Figure&nbsp;<span>3.4</span></a>) show that CLES displays much larger NRMSE, dominating the scale of the plot and confirming its poorer performance in terms of stability and precision when there are differences in means between the two groups.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-NRMSE" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NRMSE-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="chapter3_files/figure-html/fig-NRMSE-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NRMSE-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.4: Normalized relative mean square error as a function of the experimental conditions.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>For this reason, we also include a second plot (<a href="#fig-NRMSEa" class="quarto-xref">Figure&nbsp;<span>3.5</span></a>) in which CLES is excluded, as its performance is considerably worse than that of the other indexes.</p>
+<p>In this comparison, Cohen’s <span class="math inline">\(d\)</span> emerges as the most stable estimator, with consistently lower NRMSE across all conditions. <span class="math inline">\(\eta_p\)</span>, instead, shows high bias when homogeneity of variance is not respected, but performs well under same variance conditions. <span class="math inline">\(\eta\)</span> performs at the level of Cohen’s <span class="math inline">\(d\)</span> in all condition but one, when the two groups come from the same empirical distribution, reflecting the bounded nature of the index.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-NRMSEa" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-NRMSEa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="chapter3_files/figure-html/fig-NRMSEa-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-NRMSEa-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.5: Normalized relative mean square error (without CLES) as a function of the experimental conditions.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="coverage" class="level3" data-number="3.11.3">
+<h3 data-number="3.11.3" class="anchored" data-anchor-id="coverage"><span class="header-section-number">3.11.3</span> Coverage</h3>
+<p>The 95% Coverage results (<a href="#fig-coverage" class="quarto-xref">Figure&nbsp;<span>3.6</span></a>) show how Cohen’s <span class="math inline">\(d\)</span> once more has good coverage in all scenarios, with <span class="math inline">\(\eta_p\)</span> and CLES having the worst coverage across scenarios and <span class="math inline">\(\eta\)</span> performing well in all scenarios, except in the one with <span class="math inline">\(\delta = 0\)</span>, <span class="math inline">\(\sigma = 1\)</span> and <span class="math inline">\(\alpha = 0\)</span> and the one with <span class="math inline">\(\delta = 2\)</span>, <span class="math inline">\(\sigma = 1\)</span> and <span class="math inline">\(\alpha = 10\)</span>.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-coverage" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="chapter3_files/figure-html/fig-coverage-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-coverage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.6: Coverage 95% as a function of the experimental conditions.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="discussion" class="level2" data-number="3.12">
+<h2 data-number="3.12" class="anchored" data-anchor-id="discussion"><span class="header-section-number">3.12</span> Discussion</h2>
+<p>The simulation results demonstrate that the four effect-size indices that is, Cohen’s <span class="math inline">\(d\)</span>, the Common Language Effect Size (CLES), the Parametric Overlap derived from <span class="math inline">\(d\)</span> (<span class="math inline">\(\eta_p\)</span>), and the distribution-free Overlapping Index <span class="math inline">\(\eta\)</span> do not constitute interchangeable descriptions of group or condition differences when distributions deviate from normality. Across all manipulated conditions (mean differences, variance ratios, skewness, and sample sizes), the indices separate into two functional families: mean-based location estimators (<span class="math inline">\(d\)</span>, CLES, <span class="math inline">\(\eta_p\)</span>) and a distribution-sensitive overlap estimator (<span class="math inline">\(\eta\)</span>). This separation reflects that the indices derived from <span class="math inline">\(d\)</span> inherit all of its parametric limitations derived from its strict focus on means, as suggested by <span class="citation" data-cites="Peng:2014">Peng and Chen (<a href="../references.html#ref-Peng:2014" role="doc-biblioref">2014</a>)</span>. However, the performance metrics show that this conceptual grouping does not imply equivalent inferential properties: although the three <span class="math inline">\(d\)</span>-based indices behave similarly descriptively, they differ substantially in bias, stability, and coverage.</p>
+<p>Across the full simulation space, near-perfect correlations among <span class="math inline">\(d\)</span>, CLES, and <span class="math inline">\(\eta_p\)</span> (<span class="math inline">\(\rho\)</span> &gt; .93) confirm their shared theoretical base. Each assumes that the primary quantity of interest is a standardized shift in location, with dispersion treated as nuisance or absorbed through pooled variance. CLES is mathematically linked to <span class="math inline">\(d\)</span> under symmetry, and <span class="math inline">\(\eta_p\)</span> is a deterministic transformation of <span class="math inline">\(d\)</span> under normality, as corrected by <span class="citation" data-cites="Grice:2014">Grice and Barrett (<a href="../references.html#ref-Grice:2014" role="doc-biblioref">2014</a>)</span>. Thus, under approximately symmetric or mildly skewed distributions, all three indices encode the same latent structure, a rank-ordered monotonic recoding of mean distance. Nevertheless, thier performances differ: Cohen’s <span class="math inline">\(d\)</span> shows low bias across all conditions and high coverage, indicating that it is able to identify the true parameter, but CLES and <span class="math inline">\(\eta_p\)</span> show biased estimates and low coverage in some conditions, demonstrating that a high empirical correlation with <span class="math inline">\(d\)</span> does not guarantee accuracy or inferential validity.</p>
+<p>Out of the group, <span class="math inline">\(\eta\)</span> diverges systematically from classical indices (<span class="math inline">\(r \in [ .42, .47 ]\)</span>), not focusing strictly on means but capturing a broader distributional difference. Performing at the level of Cohen’s <span class="math inline">\(d\)</span> for RMB, its weakest performance or RMSR emerges exactly under strict normality, probably due to the nature of the index. The index varies from <span class="math inline">\(0\)</span>, complete disjointment, and <span class="math inline">\(1\)</span>, complete overlap, but two empirical populations will never overlap exactly even with high sample size. Again, when the two populations parameters of mean and variance are identical (<span class="math inline">\(\delta\)</span> = 0, <span class="math inline">\(\sigma\)</span> = 1), particularly when they are completely the same, <span class="math inline">\(\eta\)</span> shows low coverage, reflecting sensitivity to kernel estimation when true overlap is maximal.</p>
+<p>In practical use, <span class="math inline">\(\eta\)</span> relies on kernel-based density estimation, which smooths fluctuations and mitigates outliers <span class="citation" data-cites="Chen:2021">(<a href="../references.html#ref-Chen:2021" role="doc-biblioref">Chen et al. 2021</a>)</span>. Importantly, the overlapping package permits adjustment of the kernel function, introducing a controllable dimension of flexibility, what might be called a tailored robustness check, that allows <span class="math inline">\(\eta\)</span> to adapt to diverse data structures.</p>
+<p>At last, Cohen’s <span class="math inline">\(d\)</span> is confirmed to be a robust tool to asses groups/conditions differences based on means. However, <span class="math inline">\(\eta\)</span>, rather than standardized mean differences, quantifies shared mass between empirical densities, thereby capturing distributional aspects ignored by <span class="math inline">\(d\)</span>-based measures. Simulation evidence confirms that <span class="math inline">\(\eta\)</span> remains unbiased even under strong variance heterogeneity (ratios of 3:1 or 4:1), unlike <span class="math inline">\(\eta_p\)</span> and CLES, whose estimates become distorted under such violations <span class="citation" data-cites="Skidmore:2013">(<a href="../references.html#ref-Skidmore:2013" role="doc-biblioref">Skidmore and Thompson 2013</a>)</span>.</p>
+<p>As already noted, these distributional issues are not merely theoretical but arise frequently in substantive areas of psychological research. The present results are therefore especially relevant for cognitive psychology and neuropsychology, where reaction-time (RT) measures are commonly right-skewed and long-tailed <span class="citation" data-cites="Osmon:2018">(<a href="../references.html#ref-Osmon:2018" role="doc-biblioref">Osmon 2018</a>)</span>, and for clinical psychology, where symptom variables often exhibit floor effects in non-clinical samples and heavy right tails in clinical populations <span class="citation" data-cites="RubioAparicio:2018 Haqiqatkhah:2023">(<a href="../references.html#ref-RubioAparicio:2018" role="doc-biblioref">Rubio-Aparicio et al. 2018</a>; <a href="../references.html#ref-Haqiqatkhah:2023" role="doc-biblioref">Haqiqatkhah, Ryan, and Hamaker 2023</a>)</span>. In these settings, Cohen’s <span class="math inline">\(d\)</span> remains a meaningful summary of mean separation and, in our simulations, it continues to recover the location shift reliably across conditions. However, the same results also highlight that mean-based indices alone may provide an incomplete description of group differences when distributions diverge in shape or dispersion. In particular, <span class="math inline">\(\eta\)</span> summarizes distributional similarity directly and can therefore capture differences that are not reducible to a standardized mean contrast, including cases in which group means are similar but the distributions differ in skewness, tail behavior, or heterogeneity of variance. The complementary use of <span class="math inline">\(\eta\)</span> becomes practically important when asymmetric dispersion inflates pooled variance, a mechanism that can attenuate standardized mean differences and related <span class="math inline">\(d\)</span>-based indices under non-normality and heteroscedasticity <span class="citation" data-cites="Sun:2020">(<a href="../references.html#ref-Sun:2020" role="doc-biblioref">Sun and Cheung 2020</a>)</span>. In such cases, reporting both a mean-based index (e.g., <span class="math inline">\(d\)</span> or a related transformation) and <span class="math inline">\(\eta\)</span> provides a balanced inferential summary: <span class="math inline">\(d\)</span> anchors interpretation to location shifts that remain central for many research questions, whereas <span class="math inline">\(\eta\)</span> adds information about the extent of distributional overlap that is directly tied to differences in the overall configuration of the data <span class="citation" data-cites="Hanel:2019">(<a href="../references.html#ref-Hanel:2019" role="doc-biblioref">Hanel and Mehler 2019</a>)</span>.</p>
+<p>More practically, we recommend that researchers follow a simple set of steps when choosing between mean-based and overlap-based effect sizes. First, visualize the data (i.e.&nbsp;density/violin plots) and compute basic descriptive statistics (mean, median, variance, skewness, and kurtosis). Second, use this information to decide how to summarize group differences. When the distributions are clearly non-normal or differ in shape (e.g., skewness, tail behavior) and a mean-based index would miss substantively relevant dissimilarities, reporting the overlap index <span class="math inline">\(\eta\)</span> provides a distribution-sensitive summary. When the research question still centers on mean separation (or comparability with prior work), reporting Cohen’s <span class="math inline">\(d\)</span> together with <span class="math inline">\(\eta\)</span> can offer a clearer picture by combining a location-based effect size with a distribution-based measure of similarity. Finally, when distributions are approximately symmetric and variances are comparable and the scientific focus is a location shift, Cohen’s <span class="math inline">\(d\)</span> alone may be sufficient. In all cases, we recommend reporting uncertainty (95% CIs), using standard analytic intervals for <span class="math inline">\(d\)</span> and bootstrap-based intervals for <span class="math inline">\(\eta\)</span>.</p>
+<p>Here, <span class="math inline">\(\eta\)</span> enters not as a rival, but as a companion. Where <span class="math inline">\(d\)</span> fixes its gaze upon the center, <span class="math inline">\(\eta\)</span> listens to the contour to the way distributions overlap, diverge, and rejoin across the span of shape variation <span class="citation" data-cites="Hedges:2016">(<a href="../references.html#ref-Hedges:2016" role="doc-biblioref">Hedges and Olkin 2016</a>)</span>. In doing so, it restores something that <span class="math inline">\(d\)</span> leaves silent: the shape of difference. Their relationship is not one of substitution but of complementarity as two instruments, distinct in tone yet tuned to the same melody.</p>
+<p>Thus, the lesson is not that one index should prevail, but that both deserve to speak. <span class="math inline">\(d\)</span> translates difference into the language of averages; <span class="math inline">\(\eta\)</span> translates it into that of a broader concept of similarity between distributions. And somewhere between those two dialects between what is measured and what is experienced lies the truer inference, the quiet understanding that every distribution in psychology, like every life, bends a little away from symmetry.</p>
+</section>
+<section id="conclusion" class="level2" data-number="3.13">
+<h2 data-number="3.13" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">3.13</span> Conclusion</h2>
+<p>Effect sizes should not be treated as interchangeable. When the scientific question concerns a simple shift in location and indeed, no other significant difference in other parameters persists, <span class="math inline">\(d\)</span> represents an adequate and robust index, with very little bias and high coverage of the true parameter. But when such condition are not respected, and the question concerns distributional separation like tail behavior, heterogeneity, multimodality, or skew-driven divergence <span class="math inline">\(\eta\)</span> provides the useful and complementary description. An index as <span class="math inline">\(\eta\)</span> can capture differences that would otherwise be overlooked when merely focusing on means. With the support of an adequate data visualization process, those differences become even more clear to the researcher and allow for a more tailored interpretation.</p>
+<p>The simulation approach comparing effect size indexes employed here follows established methodological frameworks advocating controlled parameters manipulation to evaluate estimator performance <span class="citation" data-cites="Zhao:2020">(<a href="../references.html#ref-Zhao:2020" role="doc-biblioref">Zhao, Sim, and Kim 2020</a>)</span>. The core emphasis of the present study here, is that no single effect-size metric suffices; robust interpretation depends on viewing several indices together and anchoring them to the shape and structure of the observed data. Simulations offer what empirical data cannot: a controlled environment for systematic stress testing. At the same time, it reflects the very distortions that shape real-world evidence, allowing us to understand how psychological effect-size indices hold or fail under those pressures.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-akaike:1973" class="csl-entry" role="listitem">
+Akaike, H. 1973. <span>“<span class="nocase">Information theory and an extension of the maximum likelihood principle</span>.”</span> In <em><span class="nocase">Second International Symposium on Information Theory</span></em>, edited by B. N. Petrov and F. Csaki, 267–81.
+</div>
+<div id="ref-azzalini:1985" class="csl-entry" role="listitem">
+Azzalini, Adelchi. 1985. <span>“A Class of Distributions Which Includes the Normal Ones.”</span> <em>Scandinavian Journal of Statistics</em>, 171–78.
+</div>
+<div id="ref-burnham+anderson:2002" class="csl-entry" role="listitem">
+Burnham, Kenneth P, and David R Anderson. 2002. <em><span class="nocase">Model <span>S</span>election and <span>M</span>ultimodel <span>I</span>nference: <span>A</span> <span>P</span>ractical <span>I</span>nformation-<span>T</span>heoretic <span>A</span>pproach</span></em>. 2nd ed. Springer Science &amp; Business Media.
+</div>
+<div id="ref-Chen:2021" class="csl-entry" role="listitem">
+Chen, X., D. Trafimow, T. Wang, T. Tong, and C. Wang. 2021. <span>“<span class="nocase">The APP Procedure for Estimating the Cohen’s Effect Size</span>.”</span> <em>Asian Journal of Economics and Banking</em>.
+</div>
+<div id="ref-Cohen:1988" class="csl-entry" role="listitem">
+Cohen, J. 1988. <em><span class="nocase">Statistical power analysis for the behavioral sciences</span></em>. 2nd ed. Lawrence Erlbaum Associates, Hillsdale, NJ.
+</div>
+<div id="ref-Grice:2014" class="csl-entry" role="listitem">
+Grice, J., and P. Barrett. 2014. <span>“<span class="nocase">A Note on Cohen’s Overlapping Proportions of Normal Distributions</span>.”</span> <em>Psychological Reports</em> 115: 741–47.
+</div>
+<div id="ref-Hanel:2019" class="csl-entry" role="listitem">
+Hanel, P., and D. Mehler. 2019. <span>“<span class="nocase">Beyond Reporting Statistical Significance: Identifying Informative Effect Sizes to Improve Scientific Communication</span>.”</span> <em>Public Understanding of Science</em> 28: 468–85.
+</div>
+<div id="ref-Haqiqatkhah:2023" class="csl-entry" role="listitem">
+Haqiqatkhah, M. M., O. Ryan, and E. Hamaker. 2023. <span>“<span class="nocase">Skewness and Staging: Does the Floor Effect Induce Bias in Multilevel AR(1) Models?</span>”</span> <em>Multivariate Behavioral Research</em> 59: 289–319. <a href="https://doi.org/10.1080/00273171.2023.2254769">https://doi.org/10.1080/00273171.2023.2254769</a>.
+</div>
+<div id="ref-Hedges:2016" class="csl-entry" role="listitem">
+Hedges, L., and I. Olkin. 2016. <span>“<span class="nocase">Overlap between treatment and control distributions as an effect size measure in experiments</span>.”</span> <em>Psychological Methods</em> 21 (1): 61–68. <a href="https://doi.org/10.1037/met0000042">https://doi.org/10.1037/met0000042</a>.
+</div>
+<div id="ref-lakens:2013" class="csl-entry" role="listitem">
+Lakens, D. 2013. <span>“<span class="nocase">Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs</span>.”</span> <em>Frontiers in Psychology</em> 4: 863. <a href="https://doi.org/10.3389/fpsyg.2013.00863">https://doi.org/10.3389/fpsyg.2013.00863</a>.
+</div>
+<div id="ref-mastrich:2021" class="csl-entry" role="listitem">
+Mastrich, Z. 2021. <span>“<span class="nocase">A review of common language effect size indicators to facilitate research interpretability</span>.”</span> <em>Frontiers in Psychology</em>. <a href="https://doi.org/10.3389/fpsyg.2021.648770">https://doi.org/10.3389/fpsyg.2021.648770</a>.
+</div>
+<div id="ref-mcgraw+wong:1992" class="csl-entry" role="listitem">
+McGraw, Kenneth O, and SP Wong. 1992. <span>“<span class="nocase">A common language effect size statistic.</span>”</span> <em>Psychological Bulletin</em> 111 (2): 361.
+</div>
+<div id="ref-morris2008estimating" class="csl-entry" role="listitem">
+Morris, Scott B. 2008. <span>“Estimating Effect Sizes from Pretest-Posttest-Control Group Designs.”</span> <em>Organizational Research Methods</em> 11 (2): 364–86.
+</div>
+<div id="ref-Osmon:2018" class="csl-entry" role="listitem">
+Osmon, Kazakov, D. C. 2018. <span>“<span class="nocase">Non-Gaussian distributional analyses of reaction times (RT): Improvements that increase efficacy of RT tasks for describing cognitive processes.</span>”</span> <em>Neuropsychology Review</em> 28: 359–76.
+</div>
+<div id="ref-overlapping:package" class="csl-entry" role="listitem">
+Pastore, Massimiliano, Pierfrancesco Alaimo Di Loro, Marco Mingione, and Antonio Calcagni’. 2024. <em>Overlapping: Estimation of Overlapping in Empirical Distributions</em>.
+</div>
+<div id="ref-pastore+calcagni:2019" class="csl-entry" role="listitem">
+Pastore, M., and A. Calcagnì. 2019. <span>“<span class="nocase">Measuring distribution similarities between samples: A distribution-free overlapping index</span>.”</span> <em>Frontiers in Psychology</em> 10: 1089. <a href="https://doi.org/10.3389/fpsyg.2019.01089">https://doi.org/10.3389/fpsyg.2019.01089</a>.
+</div>
+<div id="ref-Peng:2014" class="csl-entry" role="listitem">
+Peng, C. Y., and L. T. Chen. 2014. <span>“<span class="nocase">Beyond Cohen’s d: Alternative Effect Size Measures for Between-Subject Designs</span>.”</span> <em>The Journal of Experimental Education</em> 82: 22–50.
+</div>
+<div id="ref-RubioAparicio:2018" class="csl-entry" role="listitem">
+Rubio-Aparicio, M., F. Marín-Martínez, J. Sánchez-Meca, and J. López-López. 2018. <span>“<span class="nocase">A methodological review of meta-analyses of the effectiveness of clinical psychology treatments</span>.”</span> <em>Behavior Research Methods</em> 50: 2057–73. <a href="https://doi.org/10.3758/s13428-017-0973-8">https://doi.org/10.3758/s13428-017-0973-8</a>.
+</div>
+<div id="ref-Skidmore:2013" class="csl-entry" role="listitem">
+Skidmore, S. T., and B. Thompson. 2013. <span>“<span class="nocase">Bias and Precision of Some Classical ANOVA Effect Sizes When Assumptions Are Violated</span>.”</span> <em>Behavior Research Methods</em> 45: 536–46.
+</div>
+<div id="ref-Sun:2020" class="csl-entry" role="listitem">
+Sun, R., and S. Cheung. 2020. <span>“<span class="nocase">The influence of nonnormality from primary studies on the standardized mean difference in meta-analysis</span>.”</span> <em>Behavior Research Methods</em>, 1–16. <a href="https://doi.org/10.3758/s13428-019-01334-x">https://doi.org/10.3758/s13428-019-01334-x</a>.
+</div>
+<div id="ref-wagenmakers+farrell:2004" class="csl-entry" role="listitem">
+Wagenmakers, Eric-Jan, and Simon Farrell. 2004. <span>“<span>AIC</span> Model Selection Using <span>A</span>kaike Weights.”</span> <em>Psychonomic Bulletin &amp; Review</em> 11 (1): 192–96.
+</div>
+<div id="ref-Zhao:2020" class="csl-entry" role="listitem">
+Zhao, J., S. Sim, and H.-M. Kim. 2020. <span>“<span class="nocase">Statistical Inference of Some Effect Sizes</span>.”</span> <em>Journal of the Korean Statistical Society</em> 49: 976–1007.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/ambraperugini\.github\.io\/PhD_Dissertation\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapter2/chapter2.html" class="pagination-link" aria-label="Application of Critical Effect Size Values to meta-analyses">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Application of Critical Effect Size Values to meta-analyses</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapter4/chapter4.html" class="pagination-link" aria-label="Sensitivity of the Overlapping Index to kernel and band width choices">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Sensitivity of the Overlapping Index to kernel and band width choices</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

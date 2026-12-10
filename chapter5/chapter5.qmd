@@ -486,13 +486,13 @@ cowplot::plot_grid(
 
 The first step is to plot the two conditions/groups (panel [A] @fig-ex2). This can easily be done with the  `overlapping` R package  [@overlapping:package]. First the user has to upload the package in the R environment, then a list object is created with the two vectors of values of the two groups/conditions, subsequently the function  `overlap` is used allowing to easily plot densities by setting  `plot = T`. Here a quick illustration of code:
 
-```{r}
+```r
 # upload the package
-cat("library( overlapping )","\n")
+library( overlapping )
 # create a list with the two vectors of observations
-cat("yList <- list( y1 = y1, y2 = y2 )","\n")
-# use the funtion overlap
-cat("overlap( yList, plot = TRUE )","\n")
+yList <- list( y1 = y1, y2 = y2 )
+# use the function overlap
+overlap( yList, plot = TRUE )
 ```
 
 ```{r}
@@ -526,9 +526,8 @@ Simultaneously, calculate descriptive statistics (see @tbl-desc-stats). The two 
 
 After visualizing the data and carefully evaluating descriptive statistics, one can move to hypothesis testing. In the case that a global test is appropriate to answer the research question, or it is a case of small sample size and assumptions violation, the performance of a statistical test on the Overlapping Index is appropriate. To perform the $\zeta$-Overlapping test, the procedure is the same as to use the `overlap` function, with the only difference that the function `perm.test` is used instead, as shown below:
 
-```{r}
-cat("perm.test( yList, paired = TRUE )","\n")
-cat("","\n")
+```r
+perm.test( yList, paired = TRUE )
 ```
 
 The function will give the following output: 
@@ -571,7 +570,10 @@ In the simulation, two density distributions will be compared for many different
 To simulate data for the second distribution we use the Skew-Normal distribution [@azzalini:1985], which is defined in the following way: given $\xi \in \mathbb{R}$, $\omega \in \mathbb{R}^{+}$ and $\alpha \in \mathbb{R}$, then for $y \in \mathbb{R}$ we have  
 
 $$
-\mathcal{SN}(y|\xi, \omega, \alpha) = \frac{1}{\omega \sqrt{2\pi}} \exp \left[ -\frac{1}{2} \left( \frac{y-\xi}{\omega} \right)^2  \right] \left[ 1+ \text{erf}\left( \alpha \left( \frac{y-\xi}{\omega\sqrt{2}}\right) \right) \right]
+\begin{aligned}
+\mathcal{SN}(y|\xi, \omega, \alpha) = {} & \frac{1}{\omega \sqrt{2\pi}} \exp \left[ -\frac{1}{2} \left( \frac{y-\xi}{\omega} \right)^2 \right] \\
+& \times \left[ 1+ \text{erf}\left( \alpha \left( \frac{y-\xi}{\omega\sqrt{2}}\right) \right) \right]
+\end{aligned}
 $$ {#eq-skew-normal}
 
 in which

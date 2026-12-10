@@ -379,7 +379,6 @@ c(m) = \frac{\Gamma\left(\frac{m}{2}\right)}{\sqrt{\frac{m}{2}} \Gamma\left(\fra
 <section id="other-models" class="level2" data-number="1.8">
 <h2 data-number="1.8" class="anchored" data-anchor-id="other-models"><span class="header-section-number">1.8</span> Other models</h2>
 <p>Despite the fact that we discussed only linear models, the same approach could be applied to other types of models such as generalized linear models. In fact, we simply need to multiply the critical value of the chosen distribution (e.g., <span class="math inline">\(t\)</span> or <span class="math inline">\(z\)</span>) by the standard error of the regression coefficient. For example, in a logistic regression with a binary predictor the estimated regression coefficient is the (log) odds ratio. We can obtain the critical odds ratio by multiplying the critical <span class="math inline">\(z\)</span> statistics (the default in R with the <code>glm</code> function) with the standard error of the regression coefficient.</p>
-<p></p>
 <div class="cell">
 <div class="cell-output-display">
 <table class="table caption-top table-sm table-striped small" data-quarto-postprocess="true">
@@ -424,86 +423,74 @@ c(m) = \frac{\Gamma\left(\frac{m}{2}\right)}{\sqrt{\frac{m}{2}} \Gamma\left(\fra
 
 </div>
 </div>
-<p></p>
 </section>
 <section id="examples-in-r" class="level2" data-number="1.9">
 <h2 data-number="1.9" class="anchored" data-anchor-id="examples-in-r"><span class="header-section-number">1.9</span> Examples in R</h2>
 <p>In this section, we introduce the aforementioned user-friendly implementation of the mathematical computations as functions of the package <code>criticalESvalue</code> in R (currently hosted on GitHub). Here, we demonstrate its application through two examples: one example of a <span class="math inline">\(t\)</span>-test on real data and a computation of the critical effect size values for a correlation from sample size. It is important to note that, in general, depending on the researcher’s hypotheses, the package allows for the calculation of either two critical effect size values for two-tailed tests or a single critical effect size value for one-tailed tests, for which the direction must be specified. In the Supplementary online materials additional examples can be found for correlation, <span class="math inline">\(t\)</span>-test, paired <span class="math inline">\(t\)</span>-test, linear models and regression coefficients.</p>
 <p>First the package should be downloaded and opened with the <code>library</code> function:</p>
-<p></p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># require(remotes)</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># remotes::install_github("psicostat/criticalESvalue")</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(criticalESvalue)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stderr">
-<pre><code>#&gt; criticalESvalue v1.0.0!</code></pre>
 </div>
-</div>
-<p></p>
 <p>For our examples on real data we used from the package <code>psych</code> the dataset “holzinger.swineford” which has a series of demographics and scores of different subtests measuring intelligence on 301 subjects. Once the package is retrieved with <code>library</code>, the dataset can be opened using <code>data</code>(“name of the dataset”). For simplicity we decided to rename it with a shorter name.</p>
-<p></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psychTools)</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(<span class="st">"holzinger.swineford"</span>)</span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>Holz <span class="ot">&lt;-</span> holzinger.swineford</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psychTools)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">data</span>(<span class="st">"holzinger.swineford"</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>Holz <span class="ot">&lt;-</span> holzinger.swineford</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p></p>
 <p>We want to know the critical value for a <span class="math inline">\(t\)</span>-test comparing boys and girls on a cognitive variable of visual perception. In this case, it can be easily done using the <code>t.test</code> function:</p>
-<p></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>tt <span class="ot">&lt;-</span> <span class="fu">t.test</span>(Holz<span class="sc">$</span>t01_visperc[Holz<span class="sc">$</span>female <span class="sc">==</span> <span class="dv">1</span>], </span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>             Holz<span class="sc">$</span>t01_visperc[Holz<span class="sc">$</span>female <span class="sc">==</span> <span class="dv">2</span>], <span class="at">var.equal =</span> T)</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">critical</span>(tt)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>tt <span class="ot">&lt;-</span> <span class="fu">t.test</span>(Holz<span class="sc">$</span>t01_visperc[Holz<span class="sc">$</span>female <span class="sc">==</span> <span class="dv">1</span>], </span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>             Holz<span class="sc">$</span>t01_visperc[Holz<span class="sc">$</span>female <span class="sc">==</span> <span class="dv">2</span>], <span class="at">var.equal =</span> T)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">critical</span>(tt)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>#&gt; 
-#&gt;  Two Sample t-test
-#&gt; 
-#&gt; data:  Holz$t01_visperc[Holz$female == 1] and Holz$t01_visperc[Holz$female == 2]
-#&gt; t = 1.4062, df = 299, p-value = 0.1607
-#&gt; alternative hypothesis: true difference in means is not equal to 0
-#&gt; 95 percent confidence interval:
-#&gt;  -0.06472157  0.38876046
-#&gt; sample estimates:
-#&gt; mean of x mean of y 
-#&gt;  4.314090  4.152071 
-#&gt; 
-#&gt; |== Effect Size and Critical Value ==| 
-#&gt; d = 0.1621764 dc = ± 0.2269606 bc = ± 0.226741 
-#&gt; g = 0.1617692 gc = ± 0.2263908</code></pre>
+<pre><code>
+    Two Sample t-test
+
+data:  Holz$t01_visperc[Holz$female == 1] and Holz$t01_visperc[Holz$female == 2]
+t = 1.4062, df = 299, p-value = 0.1607
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.06472157  0.38876046
+sample estimates:
+mean of x mean of y 
+ 4.314090  4.152071 
+
+|== Effect Size and Critical Value ==| 
+d = 0.1621764 dc = ± 0.2269606 bc = ± 0.226741 
+g = 0.1617692 gc = ± 0.2263908 </code></pre>
 </div>
 </div>
-<p></p>
 <p>The output gives a wide range of values: the Cohen’s <span class="math inline">\(d\)</span> calculated on the data (<span class="math inline">\(d\)</span>), the critical Cohen’s <span class="math inline">\(d\)</span> (<span class="math inline">\(dc\)</span>), the numerator of the formula for the critical Cohen’s <span class="math inline">\(d\)</span> (<span class="math inline">\(bc\)</span>), the Cohen’s <span class="math inline">\(d\)</span> adjusted for small samples (<span class="math inline">\(g\)</span>) and the critical Cohen’s <span class="math inline">\(d\)</span> adjusted for small samples (<span class="math inline">\(gc\)</span>). The variance is set to be equal, but if that is not the case of your data, you can also run Welch two sample <span class="math inline">\(t\)</span>-test and obtain the critical effect size values for that.</p>
 <p>In the next example we will show the use of the package’s function <code>critical_cor</code> to calculate the critical effect size values for a correlation in a prospective framework.</p>
-<p></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">60</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">critical_cor</span>(<span class="at">n =</span> n, <span class="at">hypothesis =</span> <span class="st">"two.sided"</span>, <span class="at">test =</span> <span class="st">"z"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">60</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">critical_cor</span>(<span class="at">n =</span> n, <span class="at">hypothesis =</span> <span class="st">"two.sided"</span>, <span class="at">test =</span> <span class="st">"z"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>#&gt; $rc
-#&gt; [1] 0.2539247
-#&gt; 
-#&gt; $rzc
-#&gt; [1] 0.2596036
-#&gt; 
-#&gt; $df
-#&gt; [1] 58
-#&gt; 
-#&gt; $se_r
-#&gt; numeric(0)
-#&gt; 
-#&gt; $se_rc
-#&gt; [1] 0.1270027
-#&gt; 
-#&gt; $se_rzc
-#&gt; [1] 0.1324532
-#&gt; 
-#&gt; $test
-#&gt; [1] "z"</code></pre>
+<pre><code>$rc
+[1] 0.2539247
+
+$rzc
+[1] 0.2596036
+
+$df
+[1] 58
+
+$se_r
+numeric(0)
+
+$se_rc
+[1] 0.1270027
+
+$se_rzc
+[1] 0.1324532
+
+$test
+[1] "z"</code></pre>
 </div>
 </div>
-<p></p>
 <p>The direction of the hypothesis and the test to apply, either the <span class="math inline">\(t\)</span>-test or <span class="math inline">\(z\)</span>-test, should be specified. The output will return the critical correlation value(s), the degrees of freedom, and the type of test used.</p>
 </section>
 <section id="discussion" class="level2" data-number="1.10">

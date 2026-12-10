@@ -1,0 +1,15 @@
+/* keep wide content inside the text column (scroll instead of overflowing) */
+.math.display, mjx-container[display="true"] {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+div.sourceCode, pre {
+  overflow-x: auto;
+}
+.cell-output-display table, .table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
